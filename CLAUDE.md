@@ -55,4 +55,4 @@ ESLint v10 flat + `eslint-plugin-perfectionist`: sort-imports(natural asc, `newl
 
 - `ci.yml` (PR): lint, typecheck(+`npm run test`), build, format-check, security, **lighthouse**(`/`·`/ko/` 예산: SEO·a11y ≥0.9 error / 성능·best-practices warn, `lighthouserc.json`) 병렬. SHA 고정. 워크플로 변경은 **PR로 검증**(ci.yml은 PR에서만 실행).
 - Dependabot: npm 주간(월, minor/patch 그룹), Actions 월간(전부 한 PR로 그룹). 커밋 prefix `chore(deps):`/`chore(ci):`, 라벨 `dependencies`/`ci`.
-- TypeScript는 5.x 유지: typescript-eslint peer가 `typescript <6.1.0`. lint-staged 17은 로컬 Node ≥22.22.1 필요(CI는 lint-staged 미사용).
+- TypeScript는 5.x 유지: typescript-eslint peer가 `typescript <6.1.0`이라 `dependabot.yml`이 typescript major 업데이트를 ignore한다(풀 때는 그 ignore를 지운다). lint-staged 17은 로컬 Node ≥22.22.1 필요(CI는 lint-staged 미사용).
